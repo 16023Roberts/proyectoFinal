@@ -12,7 +12,7 @@ function Foro(){
             titulo:"El agua sucia",
             fecha:"26/11/2026",
             descripcion: "Hecho por Angélica de Zapopan",
-            informacion: "Bla bla bla bla bla bla bla bla bla bla bla bla bla"
+            informacion: "Bla bla bla bla bla bla bla bla bla bla bla bla bla bla bla "
         },
         {
             id:2,

@@ -1,6 +1,6 @@
 import { Link } from "react-router-dom";
 import { UserRound } from "lucide-react";
-import "./header.css"
+import "./Header.css"
 function Header()
 {
     return(

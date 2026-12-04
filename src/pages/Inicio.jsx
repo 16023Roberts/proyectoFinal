@@ -1,5 +1,5 @@
 import { useNavigate } from 'react-router-dom'
-import "./inicio.css"
+import "./Inicio.css"
 
 function Inicio()
 {
